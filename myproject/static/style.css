@@ -1,0 +1,99 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    text-align: center;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.p1, form p {
+    color: #7f8c8d;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+form:not(.reset) {
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    display: flex;
+    flex-direction: column; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s ease;
+}
+
+form:not(.reset):hover {
+    box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+}
+
+input[type="text"],
+input[type="tel"] {
+    width: 100%; 
+    border: 1px solid #d1d5da;
+    border-radius: 8px;
+    padding: 12px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box; 
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus {
+    border-color: #3498db;
+}
+
+input[type="submit"] {
+    background-color: #34495e;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 20px;
+    transition: background 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #2c3e50;
+}
+
+form.reset {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 350px;
+    margin-top: 10px;
+}
+
+form.reset input[type="submit"] {
+    width: 100%;
+    background-color: #ecf0f1;
+    color: #7f8c8d;
+    border: 1px solid #d1d5da;
+    margin-top: 5px;
+}
+
+form.reset input[type="submit"]:hover {
+    background-color: #e74c3c;
+    color: white;
+    border-color: #e74c3c;
+}
